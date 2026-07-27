@@ -1,5 +1,5 @@
-# Hi, I'm [Your Name] 👋
-### [Your Current Role, e.g., Full-Stack Software Engineer | Cloud Specialist]
+# Hi, I'm Ashlesh Dhanvalkar 👋
+### [Full-Stack Software Engineer | Cloud Specialist]
 
 I am a passionate developer focused on building scalable, user-centric applications. I love solving complex backend problems and creating clean frontend experiences.
 
@@ -34,6 +34,6 @@ I am a passionate developer focused on building scalable, user-centric applicati
 
 ### 📫 How to Reach Me
 
-- 💼 LinkedIn: [://linkedin.com](https://linkedin.com)
-- 📧 Email: your.email@example.com
-- 🌐 Portfolio: [yourportfolio.com](https://yourportfolio.com)
+- 💼 LinkedIn: https://www.linkedin.com/in/ashlesh-dhanvalkar
+- 📧 Email: dhanvalkarashu20@gmail.com
+- 🌐 Portfolio: https://ashhworld-portfolio.vercel.app
