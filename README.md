@@ -1,39 +1,35 @@
-# Hi, I'm Ashlesh Dhanvalkar 👋
-### [Full-Stack Software Engineer | Cloud Specialist]
+# Hi there, I'm Ashlesh Dhanvalkar 👋
 
-I am a passionate developer focused on building scalable, user-centric applications. I love solving complex backend problems and creating clean frontend experiences.
+Senior Front-End Engineer with 11+ years of software engineering experience, including 5+ dedicated years building production React.js and TypeScript applications at scale.
 
----
-
-### 🛠️ Skills & Technologies
-
-- **Languages:** JavaScript, TypeScript, Python, Java, SQL
-- **Frameworks & Libraries:** React, Node.js, Express, Next.js
-- **Tools & DevOps:** Git, Docker, AWS, PostgreSQL, MongoDB
+- 🔭 **Currently:** Senior Consultant at **EY (Ernst & Young)** architecting scalable React micro-frontends and enterprise component libraries.
+- ⚡ **Specialties:** Component Library Architecture, State Management (Redux), Web Performance Optimization (Core Web Vitals), and Design Systems.
+- 🎓 **Education:** Master of Computer Applications (MCA) in Computer Software Engineering.
+- 📫 **Reach me:** [dhanvalkarashu20@gmail.com](mailto:dhanvalkarashu20@gmail.com) | [LinkedIn](https://linkedin.com/in/ashleshdhanvalkar)
 
 ---
 
-### 🚀 Featured Projects
+### 🛠 Tech Stack & Tools
 
-#### 1. [Project Name](Link to repository)
-- **Description:** A brief 1-2 sentence description of what the project does.
-- **Tech Stack:** React, Node.js, MongoDB
-- **Key Feature:** Solved [X problem] resulting in a [Y% optimization/improvement].
-
-#### 2. [Project Name 2](Link to repository)
-- **Description:** Brief description of your second best project.
-
----
-
-### 📊 GitHub Stats
-
-[![Your GitHub Stats](https://vercel.app)](https://github.com)
-[![Top Langs](https://vercel.app)](https://github.com)
+| Domain | Tech / Tools |
+| :--- | :--- |
+| **Frontend Core** | React.js, TypeScript, JavaScript (ES6+), Redux, HTML5, CSS3 |
+| **UI & Styling** | Material UI, Bootstrap, Storybook, Responsive & Mobile-First Design |
+| **Testing & Quality** | Cypress.io, Jest, Sentry Error Monitoring |
+| **Cloud & DevOps** | Azure, AWS, Docker, Kubernetes, CI/CD Pipelines, Git |
+| **Backend & Integration** | RESTful APIs, Node.js, Express.js, PHP, MySQL |
 
 ---
 
-### 📫 How to Reach Me
+### 📈 Professional Highlights
 
-- 💼 LinkedIn: https://www.linkedin.com/in/ashlesh-dhanvalkar
-- 📧 Email: dhanvalkarashu20@gmail.com
-- 🌐 Portfolio: https://ashhworld-portfolio.vercel.app
+- 🏢 **Enterprise Impact:** Scaled component libraries across 5+ squads at EY, reducing duplicate UI code by 40%.
+- 🚀 **Performance Optimization:** Cut average page load times by 52% and improved Core Web Vitals from Grade C to Grade A at Virtusa.
+- 🤖 **AI-Driven Workflows:** Applying Generative AI tools and LLMs to modern front-end engineering processes.
+
+---
+
+### 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashleshdhanvalkar)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhanvalkarashu20@gmail.com)
